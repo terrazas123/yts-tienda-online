@@ -1,0 +1,390 @@
+/* General */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  background: #0077b5;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.navbar .logo { font-weight: bold; font-size: 1.5rem; }
+.navbar ul { list-style: none; display: flex; gap: 20px; }
+.navbar a { color: white; text-decoration: none; font-weight: bold; }
+.navbar a:hover { color: #00c6ff; }
+#menu-toggle { display: none; font-size: 1.5em; background: none; border: none; color: white; cursor: pointer; }
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0077b5, #00c6ff);
+  color: white;
+}
+.hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+.hero p { margin-bottom: 20px; font-size: 1.2rem; }
+.btn {
+  background: #fff;
+  color: #0077b5;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover { background: #005f86; color: #fff; }
+
+/* Productos */
+.products {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+.products h2 { text-align: center; margin-bottom: 30px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  opacity: 0;
+  transform: translateY(30px);
+}
+.card img { width: 100%; border-radius: 10px; margin-bottom: 10px; }
+.card h3 { color: #0077b5; margin-bottom: 5px; }
+.card p { font-size: 0.9rem; margin-bottom: 10px; }
+.card .price { font-weight: bold; color: #333; }
+.card.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: 0.8s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0077b5;
+  color: white;
+  margin-top: 40px;
+}
+
+/* Responsive */
+@media(max-width:768px) {
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    background: #0077b5;
+    padding: 20px;
+  }
+  .navbar ul.open { display: flex; }
+  #menu-toggle { display: block; }
+}
+/* ==============================
+   RESET & BASE
+============================== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+.navbar {
+  background: #0077b5;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.navbar .logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.navbar a:hover {
+  color: #00c6ff;
+}
+#menu-toggle {
+  display: none;
+  font-size: 1.5em;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* ==============================
+   HERO (Encabezados de secciones)
+============================== */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #0077b5, #00c6ff);
+  color: white;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+.btn {
+  background: #fff;
+  color: #0077b5;
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: #005f86;
+  color: #fff;
+}
+
+/* ==============================
+   PRODUCTOS - CARDS
+============================== */
+.products {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+.products h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  opacity: 0;
+  transform: translateY(30px);
+}
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.card h3 {
+  color: #0077b5;
+  margin-bottom: 5px;
+}
+.card p {
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+.card .price {
+  font-weight: bold;
+  color: #333;
+  display: block;
+  margin-bottom: 10px;
+}
+.card.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: 0.8s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ==============================
+   FORMULARIOS (Compra & Contacto)
+============================== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+form input,
+form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+}
+form textarea {
+  resize: none;
+  height: 120px;
+}
+form .btn {
+  cursor: pointer;
+  text-align: center;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0077b5;
+  color: white;
+  margin-top: 40px;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+@media(max-width:768px) {
+  .navbar ul {
+    display: none;
+    flex-direction: column;
+    background: #0077b5;
+    padding: 20px;
+  }
+  .navbar ul.open {
+    display: flex;
+  }
+  #menu-toggle {
+    display: block;
+  }
+}
+/* Botón Dark Mode */
+#dark-mode-toggle {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+  color: white;
+  margin-left: 15px;
+}
+
+/* Estilo modo oscuro */
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+body.dark-mode .navbar {
+  background: #1f1f1f;
+}
+body.dark-mode .hero {
+  background: linear-gradient(135deg, #222, #444);
+}
+body.dark-mode .card {
+  background: #1f1f1f;
+  color: #e0e0e0;
+  box-shadow: 0 4px 12px rgba(255,255,255,0.05);
+}
+body.dark-mode footer {
+  background: #1f1f1f;
+}
+body.dark-mode a {
+  color: #00c6ff;
+}
+/* ==============================
+   TITULOS
+============================== */
+
+/* Títulos principales (h1) */
+h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #0077b5;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.15);
+  transition: color 0.3s, text-shadow 0.3s;
+}
+
+/* Subtítulos (h2) */
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #0077b5;
+  display: inline-block;
+  padding-bottom: 5px;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+/* Títulos secundarios (h3) */
+h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #0077b5;
+  margin-bottom: 10px;
+  transition: color 0.3s;
+}
+
+/* ==============================
+   DARK MODE para títulos
+============================== */
+body.dark-mode h1 {
+  color: #00c6ff;
+  text-shadow: 2px 2px 6px rgba(0, 198, 255, 0.3);
+}
+body.dark-mode h2 {
+  color: #e0e0e0;
+  border-color: #00c6ff;
+}
+body.dark-mode h3 {
+  color: #00c6ff;
+}
+/* Animación inicial */
+.title-anim {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* Estado visible */
+.title-anim.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
